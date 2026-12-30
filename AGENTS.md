@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Data access
+- Use the generated browser Supabase client for signed-in CRUD and rely on database RLS; keep service-role access out of browser-facing code so database permissions remain the security boundary.
