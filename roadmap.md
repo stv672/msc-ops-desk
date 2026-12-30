@@ -1,3 +1,5 @@
 # Roadmap
-- [x] Build Artist Ops Hub prototype (6 pages)
-- [ ] Connect user's own backend project `msc-ops-desk` — user must link it in Project Settings → Connectors (can't be done from chat)
+- [x] Build Artist Ops Hub prototype (six sections)
+- [ ] Create and seed campaigns, roadmap_phases, tasks, and stakeholders in connected Supabase
+- [ ] Replace mock-only data with Supabase-backed CRUD in the application
+- [ ] Review the latest uploaded brief and incorporate any additional requirements
