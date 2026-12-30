@@ -14,7 +14,160 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      campaigns: {
+        Row: {
+          artist: string
+          created_at: string
+          id: string
+          progress: number
+          target_date: string
+          title: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          artist: string
+          created_at?: string
+          id?: string
+          progress?: number
+          target_date: string
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          artist?: string
+          created_at?: string
+          id?: string
+          progress?: number
+          target_date?: string
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      roadmap_phases: {
+        Row: {
+          artist: string
+          created_at: string
+          end_date: string
+          id: string
+          is_milestone: boolean
+          label: string
+          lane: string
+          pct: number
+          start_date: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          artist: string
+          created_at?: string
+          end_date: string
+          id?: string
+          is_milestone?: boolean
+          label: string
+          lane: string
+          pct?: number
+          start_date: string
+          updated_at?: string
+        }
+        Update: {
+          artist?: string
+          created_at?: string
+          end_date?: string
+          id?: string
+          is_milestone?: boolean
+          label?: string
+          lane?: string
+          pct?: number
+          start_date?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      stakeholders: {
+        Row: {
+          artist: string
+          brand: string
+          contact: string
+          created_at: string
+          deal_value: string
+          id: string
+          next_action: string
+          stage: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          artist: string
+          brand: string
+          contact?: string
+          created_at?: string
+          deal_value?: string
+          id?: string
+          next_action?: string
+          stage?: string
+          updated_at?: string
+        }
+        Update: {
+          artist?: string
+          brand?: string
+          contact?: string
+          created_at?: string
+          deal_value?: string
+          id?: string
+          next_action?: string
+          stage?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      tasks: {
+        Row: {
+          artist: string
+          code: string
+          created_at: string
+          due_date: string | null
+          id: string
+          owner: string
+          priority: string
+          sla: string
+          status: string
+          team: string
+          title: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          artist: string
+          code: string
+          created_at?: string
+          due_date?: string | null
+          id?: string
+          owner?: string
+          priority?: string
+          sla?: string
+          status?: string
+          team: string
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          artist?: string
+          code?: string
+          created_at?: string
+          due_date?: string | null
+          id?: string
+          owner?: string
+          priority?: string
+          sla?: string
+          status?: string
+          team?: string
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
